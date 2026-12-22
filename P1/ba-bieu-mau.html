@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng công tác sinh viên</title>
+  </head>
+  <body>
+    <h1>Phòng công tác sinh viên</h1>
+    <h2>Tra điểm rèn luyện</h2>
+    <form action="/tra-diem" method="get">
+      <p>
+        <label for="tra-mssv">Mã sinh viên</label>
+        <input type="text" id="tra-mssv" name="mssv">
+      </p>
+      <p>
+        <label for="hoc-ky">Học kỳ</label>
+        <select id="hoc-ky" name="hoc_ky">
+          <option value="hk1">Học kỳ 1</option>
+          <option value="hk2">Học kỳ 2</option>
+        </select>
+      </p>
+      <button type="submit">Tra điểm</button>
+    </form>
+    <h2>Xin giấy xác nhận sinh viên</h2>
+    <form action="/xac-nhan" method="post">
+      <p>
+        <label for="xn-ho-ten">Họ tên</label>
+        <input type="text" id="xn-ho-ten" name="ho_ten">
+      </p>
+      <p>
+        <label for="xn-lop">Lớp</label>
+        <input type="text" id="xn-lop">
+      </p>
+      <p>
+        Mục đích:
+        <input type="radio" id="vay-von" name="muc_dich" value="vay_von">
+        <label for="vay-von">Vay vốn học tập</label>
+        <input type="radio" id="tam-tru" name="muc_dich" value="tam_tru">
+        <label for="tam-tru">Đăng ký tạm trú</label>
+      </p>
+      <p>
+        <input type="checkbox" id="ban-tieng-anh" name="ban_in" value="tieng_anh">
+        <label for="ban-tieng-anh">Kèm bản tiếng Anh</label>
+      </p>
+      <button type="submit">Gửi yêu cầu</button>
+    </form>
+    <h2>Góp ý cho phòng công tác sinh viên</h2>
+    <form action="/gop-y" method="get">
+      <p>
+        <label for="gy-email">Thư điện tử của bạn</label>
+        <input type="email" id="gy-email" name="email">
+      </p>
+      <p>
+        <label for="gy-noi-dung">Nội dung góp ý</label>
+        <textarea id="gy-noi-dung" name="noi_dung" maxlength="300"></textarea>
+      </p>
+      <button type="submit">Gửi góp ý</button>
+    </form>
+  </body>
+</html>
